@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  fake-api:
+    build: .
+    container_name: api-mock-aniversarios
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data.json:/app/data.json
+    restart: unless-stopped

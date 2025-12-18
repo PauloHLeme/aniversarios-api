@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "name": "João da Silva",
+    "nickname": "Joãozinho",
+    "birth_date": "1990-04-15",
+    "gender": "male",
+    "relationship": "amigo",
+    "relationship_level": "próximo",
+    "years_known": 12,
+    "hobbies": ["futebol", "churrasco", "viagens"],
+    "preferences": {
+      "favorite_tone": "informal",
+      "favorite_emojis": true,
+      "avoid_topics": ["trabalho"],
+      "likes_surprises": true
+    },
+    "birthday_context": {
+      "birthday_importance": "alta",
+      "gift_preference": "experiências",
+      "last_gift": "camisa de time"
+    },
+    "language": "pt-BR",
+    "active": true,
+    "notes": "Prefere mensagens curtas e bem-humoradas"
+  },
+  {
+    "id": 2,
+    "name": "Maria Oliveira",
+    "nickname": "Mari",
+    "birth_date": "1988-09-02",
+    "gender": "female",
+    "relationship": "esposa",
+    "relationship_level": "muito próximo",
+    "years_known": 15,
+    "hobbies": ["leitura", "yoga", "culinária"],
+    "preferences": {
+      "favorite_tone": "carinhoso",
+      "favorite_emojis": false,
+      "avoid_topics": [],
+      "likes_surprises": true
+    },
+    "birthday_context": {
+      "birthday_importance": "alta",
+      "gift_preference": "viagens",
+      "last_gift": "fim de semana romântico"
+    },
+    "language": "pt-BR",
+    "active": true,
+    "notes": "Gosta de mensagens mais longas e emocionais"
+  },
+  {
+    "id": 3,
+    "name": "Ana Pereira",
+    "nickname": "Aninha",
+    "birth_date": "2015-01-20",
+    "gender": "female",
+    "relationship": "filha",
+    "relationship_level": "muito próximo",
+    "years_known": 9,
+    "hobbies": ["desenhar", "brincar com bonecas", "assistir desenhos"],
+    "preferences": {
+      "favorite_tone": "divertido",
+      "favorite_emojis": true,
+      "avoid_topics": ["assuntos adultos"],
+      "likes_surprises": true
+    },
+    "birthday_context": {
+      "birthday_importance": "alta",
+      "gift_preference": "brinquedos",
+      "last_gift": "kit de pintura"
+    },
+    "language": "pt-BR",
+    "active": true,
+    "notes": "Mensagem deve ser lúdica e simples"
+  },
+  {
+    "id": 4,
+    "name": "Carlos Mendes",
+    "nickname": "Carlão",
+    "birth_date": "1985-11-10",
+    "gender": "male",
+    "relationship": "colega",
+    "relationship_level": "médio",
+    "years_known": 5,
+    "hobbies": ["corrida", "tecnologia", "podcasts"],
+    "preferences": {
+      "favorite_tone": "neutro",
+      "favorite_emojis": false,
+      "avoid_topics": ["política"],
+      "likes_surprises": false
+    },
+    "birthday_context": {
+      "birthday_importance": "média",
+      "gift_preference": "livros",
+      "last_gift": null
+    },
+    "language": "pt-BR",
+    "active": true,
+    "notes": "Prefere mensagens objetivas"
+  },
+  {
+    "id": 5,
+    "name": "Luciana Rocha",
+    "nickname": "Lu",
+    "birth_date": "1995-06-30",
+    "gender": "female",
+    "relationship": "amiga",
+    "relationship_level": "próximo",
+    "years_known": 8,
+    "hobbies": ["fotografia", "natureza", "cafés"],
+    "preferences": {
+      "favorite_tone": "criativo",
+      "favorite_emojis": true,
+      "avoid_topics": [],
+      "likes_surprises": true
+    },
+    "birthday_context": {
+      "birthday_importance": "alta",
+      "gift_preference": "experiências",
+      "last_gift": "álbum de fotos"
+    },
+    "language": "pt-BR",
+    "active": true,
+    "notes": "Gosta de mensagens criativas e personalizadas"
+  }
+]
