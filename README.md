@@ -8,6 +8,8 @@
 
 Este projeto é uma API desenvolvida para gerenciar informações de amigos e familiares, com o objetivo de auxiliar na criação de mensagens de aniversário personalizadas. Ele armazena dados como preferências, hobbies, nível de relacionamento e contexto de presentes, servindo como backend para aplicações de automação de mensagens ou assistentes pessoais.
 
+Esta API funciona em parceria com o projeto encontrado no repositório [https://github.com/PauloHLeme/desafio-de-projeto-etl-com-python.git](https://github.com/PauloHLeme/desafio-de-projeto-etl-com-python.git)
+
 ## 💻 Como Executar o Projeto
 
 Existem duas maneiras de executar esta API em sua máquina local. A primeira, utilizando Docker, é a mais recomendada pela simplicidade. A segunda é através de um ambiente Python local.
